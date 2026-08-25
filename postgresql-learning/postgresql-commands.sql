@@ -2,7 +2,9 @@
 
 \c databaseName            -- Connect/switch to a database
 
-\dt                        -- List tables in the current database
+\d                         -- Lists all relations in the current database. That includes tables, sequences, views, indexes, and so on.
+
+\dt                        -- List tables in the current database (only lists tables)
 
 \dt+                       -- List tables with additional information
 
