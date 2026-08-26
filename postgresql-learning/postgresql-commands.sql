@@ -43,6 +43,12 @@ ALTER TABLE tableName     -- rename the column
 RENAME COLUMN 
 oldName TO newName;
 
+\df                       -- List all procedures
+
+\df procedureName         -- Show details of a specific procedure   
+
+\sf procedureName         -- Show the source code of a specific procedure
+
 psql -U postgres           -- Start psql and connect as the postgres user
 
 database_name=# SELECT column_name ->> 'key_name' FROM table_name;
